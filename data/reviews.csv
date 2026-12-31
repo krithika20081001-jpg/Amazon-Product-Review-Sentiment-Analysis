@@ -1,0 +1,31 @@
+review,sentiment
+"The product is excellent and works perfectly",positive
+"Great quality and fast delivery",positive
+"I love this product, it is worth the money",positive
+"Very useful and easy to use",positive
+"Good value for the price",positive
+"Fantastic performance, highly recommended",positive
+"The item is exactly as described",positive
+"Works well and looks beautiful",positive
+"Very happy with this purchase",positive
+"Battery life is amazing",positive
+"Easy to install and use",positive
+"Superb quality and reliable",positive
+"Arrived on time and works great",positive
+"Excellent product, would buy again",positive
+"Really satisfied with the product",positive
+"Poor quality and stopped working",negative
+"Very disappointing, waste of money",negative
+"The product is damaged and unusable",negative
+"Does not work as expected",negative
+"Terrible quality, not recommended",negative
+"Stopped working after two days",negative
+"Delivery was late and packaging was bad",negative
+"Not worth the price",negative
+"I regret buying this product",negative
+"Battery drains very quickly",negative
+"Missing parts in the package",negative
+"Cheap material and poor design",negative
+"Product description is misleading",negative
+"Customer service was not helpful",negative
+"Very unhappy with this purchase",negative
