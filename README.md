@@ -1,2 +1,2 @@
-# Product-Review-Sentiment-Analysis
-Built a Machine Learning application to classify product reviews as Positive or Negative using Python and Scikit-learn. Implemented text preprocessing, TF-IDF vectorization, and Logistic Regression, evaluating performance using Accuracy and F1-score.
+# Amazon-Product-Review-Sentiment-Analysis
+Built an ML model using Python and Scikit-learn to classify Amazon product reviews as positive or negative using TF-IDF and Logistic Regression. Evaluated performance using Accuracy and F1-score.
